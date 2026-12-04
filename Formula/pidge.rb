@@ -1,22 +1,22 @@
 class Pidge < Formula
   desc "A fast CLI for e-mail and calendar"
   homepage "https://github.com/mklab-se/pidge"
-  version "3.3.0"
+  version "3.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/pidge/releases/download/v#{version}/pidge-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "fbc108fbdb8179cc971ac66f2a78ef037ec51ffe7bb4d0a2bb41d62f254f9c5b"
+      sha256 "cfce28f26e7f16d92c4d2e445be5cd61330dd64b768fa65ca1fe483120cbfc38"
     else
       url "https://github.com/mklab-se/pidge/releases/download/v#{version}/pidge-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "bf069fc370beeff60c463b90d2cc7849a796c5f0e410f655a9cfaadd61bce1e0"
+      sha256 "1aa79f07fe5db8427fcaeb19dfdaf48ae15df205d5049b327ddfcdb79a1d3893"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/pidge/releases/download/v#{version}/pidge-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d4b5feb1e3a796d8130cbfcdfa86e55046e8e72631d5bb5708c20c349e5b27da"
+    sha256 "5c0ecb70252833bc4a92c920a1a891369d491fe20988c91fba3e16a21db7c8b3"
   end
 
   def install
