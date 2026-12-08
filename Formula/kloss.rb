@@ -1,22 +1,22 @@
 class Kloss < Formula
   desc "Build models from virtual bricks, by hand or through MCP"
   homepage "https://github.com/mklab-se/kloss"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/kloss/releases/download/v#{version}/kloss-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "246a39048a1e2dab665f41acf0002ac858298fa69dc018dd9a5b29e8ccac3ac8"
+      sha256 "f69ba688749ac2926cde2524b5edff33c97e5a4e62d544c11d221c3ea18dbaad"
     else
       url "https://github.com/mklab-se/kloss/releases/download/v#{version}/kloss-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "31c49671b9532f7e2f205f7e9d6a0868c2eeaab459e5b23f3f8da6d4290ba51c"
+      sha256 "78803c6d8f20b1861c0d6bf7a3dafea3bc4e354c725d6160b3e8e8c27a6e729b"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/kloss/releases/download/v#{version}/kloss-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "de930176467b5abc995cb1e09e0484a957bc750f4ebcc70aebcfeb9b4c256153"
+    sha256 "3d692368c776642dcce4e1db3cb7b7bc1e7186703e2ecd5202f02dd2cdcf08c0"
   end
 
   def install
