@@ -1,22 +1,22 @@
 class Krymp < Formula
   desc "Convert, scale down and shrink images (PNG, JPG, HEIC)"
   homepage "https://github.com/mklab-se/krymp"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/krymp/releases/download/v#{version}/krymp-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "6b42c2b78fd7c7acdbfed345aa1c8909169f61b8d1acfbded5b277f5c78b759d"
+      sha256 "92036fffbc99735cc5fcb7223e18d66c714fcae56482421b68ee92eb8d612ff5"
     else
       url "https://github.com/mklab-se/krymp/releases/download/v#{version}/krymp-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "c400b8f74ef5c3eb990e612863c608f5c2c6d4cb16884cd1c52faf4563e4797b"
+      sha256 "51d94d679e316f97f9d054ea1d22741a6eb80e66f59d865eaf7a88ec8306a495"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/krymp/releases/download/v#{version}/krymp-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "84509a6d0dead2b14ac20a6630fac71aac68e782572b6b5fd2c68dda8aaf3389"
+    sha256 "2c19e8414758e4c06ce358286e72812f197ab1c2bb1ea7ae0510e25f359661de"
   end
 
   def install
