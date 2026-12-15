@@ -1,22 +1,22 @@
 class RustyTmpl < Formula
   desc "An infinite canvas for your notes, stored as Markdown"
   homepage "https://github.com/mklab-se/skiss"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/skiss/releases/download/v#{version}/skiss-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "8bb62b7b28cbe77a7b916f39048fdd784a6816597ba4c1bdbe769b11af0218ff"
+      sha256 "2d5b2f91bd2536ed309829b2e31308e8c36062416cb8918b315df158ead5063b"
     else
       url "https://github.com/mklab-se/skiss/releases/download/v#{version}/skiss-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "9f0be984059ca85d26549ecaf4d8d4a218fe04bc1f86e68dd0ae4eac7302390d"
+      sha256 "d36eaf785ac31c34fb854b72773cb5f3425b8515fea670f3a9f2b7e64d28e0c8"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/skiss/releases/download/v#{version}/skiss-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "16aa8f4b3ab6776319130fb1f990726553713f39b3e8ef557d6a5db772afb684"
+    sha256 "e09edf7a43191f018ec32754fd9b9e2a5a8c71b292130cc9fc1b1bef190af6f4"
   end
 
   def install
