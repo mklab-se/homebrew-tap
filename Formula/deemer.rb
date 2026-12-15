@@ -1,22 +1,22 @@
 class Deemer < Formula
   desc "Run AI-assisted integration tests that judge whether your tests passed"
   homepage "https://github.com/mklab-se/deemer"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/deemer/releases/download/v#{version}/deemer-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "bf65f0526de8f0c521a9d4dd25c0ce9d08dd7e87cf3ff54aeb649913c90e2925"
+      sha256 "faddc5749ce60a1ff3f69ed03297c0a731e57b495b98dfd60e011d956ba274d6"
     else
       url "https://github.com/mklab-se/deemer/releases/download/v#{version}/deemer-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "b491a4154ec84cee0c84a468c51928d639fda1313ef3cf0cdc4a8e40ce0de159"
+      sha256 "693fcdb2851a261d6e2338891186b6701637e21de55d75aa92837aec066951a6"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/deemer/releases/download/v#{version}/deemer-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "17bf26589e4ac0ade8904db3211c413027dc96df1da88ad189b252f1e4710319"
+    sha256 "b7fc01a62dba4ff2b64181baa91bf144018d800bbbfb7d8a436d6cc2d16b3f1f"
   end
 
   def install
