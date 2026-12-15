@@ -1,22 +1,22 @@
 class Stafett < Formula
   desc "Shared memory for all your AI harnesses"
   homepage "https://github.com/mklab-se/stafett"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/stafett/releases/download/v#{version}/stafett-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "e7bf85a46c52c2f69cf052a62982c24a3dacf2208d34b99467392625eb464cfe"
+      sha256 "3b0c191df7cae8fc9cd352989cce6b7b4f3f33fd0d66d819208c84065e9fa5aa"
     else
       url "https://github.com/mklab-se/stafett/releases/download/v#{version}/stafett-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "fdaf08585a8230b8cb9e0a3486ae9357f6c4664e120e62f9135d46d95e9445b6"
+      sha256 "6d9e24657933b70be8a31e6caa9c57c5bbc05ef4bdf25d0b5ca4136f8f598695"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/stafett/releases/download/v#{version}/stafett-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "e857ed68fbcf34f352dbe7cc1b8edad75282b081fbafafdee4d5eb1bc09f34be"
+    sha256 "d2c62f5f2a19ce9e0dba3cc695cfe0973028c5f1520648f89b1de32e6ff6905a"
   end
 
   def install
