@@ -1,22 +1,22 @@
 class Ailloy < Formula
   desc "An AI abstraction layer for Rust"
   homepage "https://github.com/mklab-se/ailloy"
-  version "5.0.0"
+  version "5.0.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mklab-se/ailloy/releases/download/v#{version}/ailloy-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "91d6ae4b206871e235b86d2db20e69cc21fd8fc36cbf4a9fec8dd85936c99f85"
+      sha256 "3df11e960df21a4458be14b5c957ccddfb0b7b714d78eb597fbbb3593ba75649"
     else
       url "https://github.com/mklab-se/ailloy/releases/download/v#{version}/ailloy-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "28cd6570e6539cde4f193560341bd0ff53e9a8f37ab9fb2db23eb91eddd61141"
+      sha256 "181a8851db9b3cdcef49e8433a6265a536a70fd250fc40cbabcbc3580d395654"
     end
   end
 
   on_linux do
     url "https://github.com/mklab-se/ailloy/releases/download/v#{version}/ailloy-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "ef503f25d6eee5e588f625ccd5d4ce226fe9c8639a60941b25ede1949aeec726"
+    sha256 "d8568d3ae04f4366e535180eac2c5e7ad072701caedc2a44c5185551684a443b"
   end
 
   def install
